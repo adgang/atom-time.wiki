@@ -1,0 +1,1 @@
+Well they have a sidebar. So I guess having an index like sites is possible. Next step is to see how easy it is to access and add links to the sidebar. How to create a hierarchy of links.
